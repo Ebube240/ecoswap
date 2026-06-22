@@ -1,0 +1,125 @@
+/* Full-page background */
+.home-container {
+  min-height: 100vh;
+  padding: 80px 20px;
+  text-align: center;
+
+  /* Background image + overlay */
+  background:
+    linear-gradient(
+      rgba(255, 255, 255, 0.85),
+      rgba(255, 255, 255, 0.85)
+    ),
+    url("/Homeimage.jpg"); /* put image in /public */
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Title */
+.home-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #1b5e20;
+}
+
+/* Subtitle */
+.home-tagline {
+  font-size: 1.25rem;
+  margin-bottom: 40px;
+  color: #444;
+}
+
+/* Search + filter container */
+.home-controls {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 50px;
+  flex-wrap: wrap;
+}
+
+/* Search input */
+.home-controls input {
+  width: 260px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+/* Category dropdown */
+.home-controls select {
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  background: white;
+}
+
+/* Items grid */
+.items-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Individual item card */
+.item-card {
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  text-align: left;
+
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Hover effect */
+.item-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12);
+}
+
+/* Item image */
+.item-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+/* Item title */
+.item-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+  color: #2e7d32;
+}
+
+/* Item description */
+.item-card p {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+/* Category badge */
+.item-category {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 12px;
+  background: #e8f5e9;
+  color: #2e7d32;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.item-card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
